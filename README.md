@@ -73,4 +73,3 @@ The objective is to use SQL to transform raw e-commerce data into useful busines
 ## Author
 Amit Gupta
 
-GitHub: https://github.com/amitgupta654312-alt
